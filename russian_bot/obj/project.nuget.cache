@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "wz0XeWHS/gQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\berkay\\Desktop\\necessary\\russian-bot\\russian_bot\\russian_bot\\russian_bot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\berkay\\.nuget\\packages\\newtonsoft.json\\12.0.2\\newtonsoft.json.12.0.2.nupkg.sha512",
+    "C:\\Users\\berkay\\.nuget\\packages\\system.io.pipelines\\9.0.10\\system.io.pipelines.9.0.10.nupkg.sha512",
+    "C:\\Users\\berkay\\.nuget\\packages\\system.text.encodings.web\\9.0.10\\system.text.encodings.web.9.0.10.nupkg.sha512",
+    "C:\\Users\\berkay\\.nuget\\packages\\system.text.json\\9.0.10\\system.text.json.9.0.10.nupkg.sha512",
+    "C:\\Users\\berkay\\.nuget\\packages\\telegram.bot\\18.0.0\\telegram.bot.18.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

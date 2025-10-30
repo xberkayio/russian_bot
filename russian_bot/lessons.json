@@ -1,0 +1,276 @@
+[
+  {
+    "case_number": 1,
+    "name_russian": "Именительный падеж",
+    "name_english": "Nominative Case",
+    "questions": "Кто? Что? (Who? What?)",
+    "usage": "This is the basic form - the subject of the sentence. Used when someone/something IS or DOES something.",
+    "explanation": "The Nominative case is the dictionary form. It's what you see when you look up a word. Use it for:\n• The subject doing an action\n• After the verb 'to be' (это, есть)\n• When introducing yourself",
+    "endings": [
+      "Masculine: -ø (consonant/й)",
+      "Feminine: -а/-я",
+      "Neuter: -о/-е",
+      "Plural: -ы/-и/-а"
+    ],
+    "examples": [
+      {
+        "russian": "Это студент.",
+        "english": "This is a student.",
+        "note": "'студент' is the subject"
+      },
+      {
+        "russian": "Кошка спит.",
+        "english": "The cat is sleeping.",
+        "note": "'кошка' is doing the action"
+      },
+      {
+        "russian": "Меня зовут Иван.",
+        "english": "My name is Ivan.",
+        "note": "'Иван' after the verb"
+      },
+      {
+        "russian": "Книга на столе.",
+        "english": "The book is on the table.",
+        "note": "'книга' is the subject"
+      }
+    ],
+    "tips": [
+      "This is the easiest case - just use the basic form!",
+      "Always the subject of 'is/are' or 'does/do'",
+      "No prepositions change this case"
+    ]
+  },
+  {
+    "case_number": 2,
+    "name_russian": "Родительный падеж",
+    "name_english": "Genitive Case",
+    "questions": "Кого? Чего? (Of whom? Of what?)",
+    "usage": "Shows possession, absence, quantity, or after 'from/of'. Think of it as 's or 'of' in English.",
+    "explanation": "The Genitive is super important! Use it when:\n• Showing ownership (John's book)\n• After нет (there is no...)\n• After numbers 2, 3, 4\n• With many prepositions (у, от, до, из, без, для)",
+    "endings": [
+      "Masculine: -а/-я",
+      "Feminine: -ы/-и",
+      "Neuter: -а/-я",
+      "Plural: -ов/-ей/-ø"
+    ],
+    "examples": [
+      {
+        "russian": "Это книга студента.",
+        "english": "This is the student's book.",
+        "note": "студент → студента (possession)"
+      },
+      {
+        "russian": "У меня нет времени.",
+        "english": "I don't have time.",
+        "note": "время → времени (after нет)"
+      },
+      {
+        "russian": "Два яблока.",
+        "english": "Two apples.",
+        "note": "яблоко → яблока (after number 2)"
+      },
+      {
+        "russian": "Чашка чая.",
+        "english": "A cup of tea.",
+        "note": "чай → чая (of tea)"
+      },
+      {
+        "russian": "Я из России.",
+        "english": "I am from Russia.",
+        "note": "Россия → России (after из)"
+      }
+    ],
+    "tips": [
+      "Think 'of' or 's in English",
+      "After нет always use Genitive!",
+      "Very common with prepositions: у, от, до, из, без, для"
+    ]
+  },
+  {
+    "case_number": 3,
+    "name_russian": "Дательный падеж",
+    "name_english": "Dative Case",
+    "questions": "Кому? Чему? (To whom? To what?)",
+    "usage": "Shows the indirect object - to/for someone. Think 'giving TO someone' or 'it's good FOR someone'.",
+    "explanation": "Dative shows direction towards or benefit for someone. Use it:\n• After verbs of giving, telling, helping\n• With age (Мне 20 лет)\n• With feelings/conditions (Мне холодно)\n• After prepositions: к (towards), по (along/according to)",
+    "endings": [
+      "Masculine: -у/-ю",
+      "Feminine: -е/-и",
+      "Neuter: -у/-ю",
+      "Plural: -ам/-ям"
+    ],
+    "examples": [
+      {
+        "russian": "Я дал книгу другу.",
+        "english": "I gave a book to my friend.",
+        "note": "друг → другу (to friend)"
+      },
+      {
+        "russian": "Мне двадцать лет.",
+        "english": "I am twenty years old.",
+        "note": "я → мне (age construction)"
+      },
+      {
+        "russian": "Ему холодно.",
+        "english": "He is cold.",
+        "note": "он → ему (feeling)"
+      },
+      {
+        "russian": "Я иду к врачу.",
+        "english": "I'm going to the doctor.",
+        "note": "врач → врачу (towards)"
+      },
+      {
+        "russian": "По улице.",
+        "english": "Along the street.",
+        "note": "улица → улице (preposition по)"
+      }
+    ],
+    "tips": [
+      "Think 'TO whom' or 'FOR whom'",
+      "Common with emotions: мне нравится, ему скучно",
+      "Age always uses Dative: Мне/Тебе/Ему + number + лет"
+    ]
+  },
+  {
+    "case_number": 4,
+    "name_russian": "Винительный падеж",
+    "name_english": "Accusative Case",
+    "questions": "Кого? Что? (Whom? What?)",
+    "usage": "Shows the direct object - the thing receiving the action. Used after most action verbs.",
+    "explanation": "Accusative is for the direct object - what/whom you're acting upon. Use it:\n• After action verbs (see, love, know, read, etc.)\n• With motion verbs going somewhere\n• After prepositions: в, на (when going TO a place)",
+    "endings": [
+      "Masculine (animate): -а/-я",
+      "Masculine (inanimate): = Nominative",
+      "Feminine: -у/-ю",
+      "Neuter: = Nominative",
+      "Plural (animate): = Genitive",
+      "Plural (inanimate): = Nominative"
+    ],
+    "examples": [
+      {
+        "russian": "Я вижу друга.",
+        "english": "I see my friend.",
+        "note": "друг → друга (animate, direct object)"
+      },
+      {
+        "russian": "Я читаю книгу.",
+        "english": "I am reading a book.",
+        "note": "книга → книгу (direct object)"
+      },
+      {
+        "russian": "Я иду в школу.",
+        "english": "I am going to school.",
+        "note": "школа → школу (motion towards)"
+      },
+      {
+        "russian": "Он любит музыку.",
+        "english": "He loves music.",
+        "note": "музыка → музыку (direct object)"
+      },
+      {
+        "russian": "Я знаю тебя.",
+        "english": "I know you.",
+        "note": "ты → тебя (direct object, animate)"
+      }
+    ],
+    "tips": [
+      "Most common case after Nominative!",
+      "Animate = living things, inanimate = objects",
+      "в/на + Accusative = going TO; в/на + Prepositional = AT/IN"
+    ]
+  },
+  {
+    "case_number": 5,
+    "name_russian": "Творительный падеж",
+    "name_english": "Instrumental Case",
+    "questions": "Кем? Чем? (By whom? By what? With what?)",
+    "usage": "Shows the instrument/tool/means, or accompaniment. Think 'WITH something' or 'BY means of'.",
+    "explanation": "Instrumental shows HOW something is done or WHO you're WITH. Use it:\n• After с (with - together with someone)\n• Showing profession (Он работает врачом)\n• Showing the tool/means (писать ручкой)\n• After быть in past/future (Он был студентом)",
+    "endings": [
+      "Masculine: -ом/-ем",
+      "Feminine: -ой/-ей",
+      "Neuter: -ом/-ем",
+      "Plural: -ами/-ями"
+    ],
+    "examples": [
+      {
+        "russian": "Я пишу ручкой.",
+        "english": "I write with a pen.",
+        "note": "ручка → ручкой (instrument)"
+      },
+      {
+        "russian": "Я иду с другом.",
+        "english": "I'm going with a friend.",
+        "note": "друг → другом (accompaniment)"
+      },
+      {
+        "russian": "Он работает врачом.",
+        "english": "He works as a doctor.",
+        "note": "врач → врачом (profession)"
+      },
+      {
+        "russian": "Он был студентом.",
+        "english": "He was a student.",
+        "note": "студент → студентом (past tense 'to be')"
+      },
+      {
+        "russian": "Я горжусь тобой.",
+        "english": "I'm proud of you.",
+        "note": "ты → тобой (after certain verbs)"
+      }
+    ],
+    "tips": [
+      "Think 'WITH' or 'BY MEANS OF'",
+      "After preposition с always Instrumental",
+      "Professions after работать use Instrumental"
+    ]
+  },
+  {
+    "case_number": 6,
+    "name_russian": "Предложный падеж",
+    "name_english": "Prepositional Case",
+    "questions": "О ком? О чём? (About whom? About what?)",
+    "usage": "Always used with prepositions! Shows location or topic of conversation. Never used alone.",
+    "explanation": "The Prepositional MUST have a preposition (hence the name!). Use it:\n• After в/на (when AT/IN a place, not motion)\n• After о/об (about, concerning)\n• After other prepositions: при (at/in presence of)",
+    "endings": [
+      "Masculine: -е/-и",
+      "Feminine: -е/-и",
+      "Neuter: -е/-и",
+      "Plural: -ах/-ях"
+    ],
+    "examples": [
+      {
+        "russian": "Я в школе.",
+        "english": "I am at school.",
+        "note": "школа → школе (location, not motion)"
+      },
+      {
+        "russian": "Книга на столе.",
+        "english": "The book is on the table.",
+        "note": "стол → столе (location)"
+      },
+      {
+        "russian": "Мы говорим о музыке.",
+        "english": "We are talking about music.",
+        "note": "музыка → музыке (topic with о)"
+      },
+      {
+        "russian": "Я думаю о тебе.",
+        "english": "I'm thinking about you.",
+        "note": "ты → тебе (after preposition о)"
+      },
+      {
+        "russian": "Он живёт в России.",
+        "english": "He lives in Russia.",
+        "note": "Россия → России (location)"
+      }
+    ],
+    "tips": [
+      "NEVER used without a preposition!",
+      "в/на + Prepositional = AT/IN (location)",
+      "в/на + Accusative = TO (motion)",
+      "Most common preposition: в (in/at)"
+    ]
+  }
+]

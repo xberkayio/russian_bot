@@ -1,0 +1,318 @@
+[
+  {
+    "case_number": 1,
+    "name_russian": "Именительный падеж",
+    "name_turkish": "Yalın Hal (Nominative)",
+    "questions_label": "Sorular",
+    "questions": "Кто? Что? (Kim? Ne?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Temel form - cümlenin öznesi. Birisi/birşey bir şey OLDUĞUNDA veya YAPTIĞINDA kullanılır.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Yalın hal, kelimenin sözlükteki temel halidir. Şu durumlarda kullanılır:\n• Eylemi yapan özne\n• 'Olmak' fiilinden sonra (это, есть)\n• Kendinizi tanıtırken",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril: -ø (ünsüz/й ile biter)",
+      "Dişil: -а/-я",
+      "Nötr: -о/-е",
+      "Çoğul: -ы/-и/-а"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Это студент.",
+        "turkish": "Bu bir öğrenci.",
+        "note": "'студент' öznedir"
+      },
+      {
+        "russian": "Кошка спит.",
+        "turkish": "Kedi uyuyor.",
+        "note": "'кошка' eylemi yapıyor"
+      },
+      {
+        "russian": "Меня зовут Иван.",
+        "turkish": "Benim adım İvan.",
+        "note": "'Иван' fiilden sonra"
+      },
+      {
+        "russian": "Книга на столе.",
+        "turkish": "Kitap masanın üzerinde.",
+        "note": "'книга' öznedir"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "En kolay hal - sadece temel formu kullan!",
+      "Her zaman 'olmak' veya 'yapmak' fiilinin öznesidir",
+      "Hiçbir edat bu hali değiştirmez"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  },
+  {
+    "case_number": 2,
+    "name_russian": "Родительный падеж",
+    "name_turkish": "-in/-ın Hali (Genitive)",
+    "questions_label": "Sorular",
+    "questions": "Кого? Чего? (Kimin? Neyin?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Sahipliği, yokluğu, miktarı gösterir veya 'den/-dan' anlamında kullanılır. Türkçedeki -in/-ın/-un/-ün ekine benzer.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Genitive çok önemli! Şu durumlarda kullanılır:\n• Sahiplik gösterirken (Ali'nin kitabı)\n• 'Нет' (yok) kelimesinden sonra\n• 2, 3, 4 sayılarından sonra\n• Birçok edatla (у, от, до, из, без, для)",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril: -а/-я",
+      "Dişil: -ы/-и",
+      "Nötr: -а/-я",
+      "Çoğul: -ов/-ей/-ø"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Это книга студента.",
+        "turkish": "Bu öğrencinin kitabı.",
+        "note": "студент → студента (sahiplik)"
+      },
+      {
+        "russian": "У меня нет времени.",
+        "turkish": "Benim vaktim yok.",
+        "note": "время → времени (нет'ten sonra)"
+      },
+      {
+        "russian": "Два яблока.",
+        "turkish": "İki elma.",
+        "note": "яблоко → яблока (2 sayısından sonra)"
+      },
+      {
+        "russian": "Чашка чая.",
+        "turkish": "Bir fincan çay.",
+        "note": "чай → чая (çayın)"
+      },
+      {
+        "russian": "Я из России.",
+        "turkish": "Ben Rusya'danım.",
+        "note": "Россия → России (из edatından sonra)"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "Türkçedeki -in/-ın/-un/-ün eki gibi düşün",
+      "Нет'ten sonra her zaman Genitive!",
+      "У, от, до, из, без, для edatlarıyla çok yaygın"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  },
+  {
+    "case_number": 3,
+    "name_russian": "Дательный падеж",
+    "name_turkish": "-e/-a Hali (Dative)",
+    "questions_label": "Sorular",
+    "questions": "Кому? Чему? (Kime? Neye?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Dolaylı nesneyi gösterir - birine/birşeye. 'Vermek' veya 'iyi gelmek' gibi fiillerle. Türkçedeki -e/-a ekine benzer.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Dative birine doğru yönelimi veya fayda gösterir. Şu durumlarda kullanılır:\n• Vermek, söylemek, yardım etmek fiillerinden sonra\n• Yaş belirtirken (Мне 20 лет - Benim 20 yaşım var)\n• Duygular/durumlar (Мне холодно - Bana soğuk geliyor)\n• К (doğru), по (boyunca) edatlarından sonra",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril: -у/-ю",
+      "Dişil: -е/-и",
+      "Nötr: -у/-ю",
+      "Çoğul: -ам/-ям"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Я дал книгу другу.",
+        "turkish": "Arkadaşıma kitap verdim.",
+        "note": "друг → другу (arkadaşa)"
+      },
+      {
+        "russian": "Мне двадцать лет.",
+        "turkish": "Benim 20 yaşım var.",
+        "note": "я → мне (yaş yapısı)"
+      },
+      {
+        "russian": "Ему холодно.",
+        "turkish": "Ona soğuk geliyor.",
+        "note": "он → ему (duygu)"
+      },
+      {
+        "russian": "Я иду к врачу.",
+        "turkish": "Doktora gidiyorum.",
+        "note": "врач → врачу (doğru)"
+      },
+      {
+        "russian": "По улице.",
+        "turkish": "Cadde boyunca.",
+        "note": "улица → улице (по edatı)"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "Türkçedeki -e/-a eki gibi 'KIME' veya 'NEYE' düşün",
+      "Duygularla yaygın: мне нравится (hoşuma gidiyor), ему скучно (ona sıkıcı geliyor)",
+      "Yaş her zaman Dative: Мне/Тебе/Ему + sayı + лет"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  },
+  {
+    "case_number": 4,
+    "name_russian": "Винительный падеж",
+    "name_turkish": "-i/-ı Hali (Accusative)",
+    "questions_label": "Sorular",
+    "questions": "Кого? Что? (Kimi? Neyi?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Doğrudan nesneyi gösterir - eylemi alan şey. Çoğu eylem fiilinden sonra kullanılır. Türkçedeki -i/-ı/-u/-ü ekine benzer.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Accusative doğrudan nesne içindir - üzerinde eylem yaptığınız kişi/şey. Şu durumlarda kullanılır:\n• Eylem fiillerinden sonra (görmek, sevmek, bilmek, okumak, vb.)\n• Hareket fiilleriyle bir yere giderken\n• В, на edatlarından sonra (bir yere GİDERKEN)",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril (canlı): -а/-я",
+      "Eril (cansız): = Yalın Hal",
+      "Dişil: -у/-ю",
+      "Nötr: = Yalın Hal",
+      "Çoğul (canlı): = Genitive",
+      "Çoğul (cansız): = Yalın Hal"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Я вижу друга.",
+        "turkish": "Arkadaşımı görüyorum.",
+        "note": "друг → друга (canlı, doğrudan nesne)"
+      },
+      {
+        "russian": "Я читаю книгу.",
+        "turkish": "Kitap okuyorum.",
+        "note": "книга → книгу (doğrudan nesne)"
+      },
+      {
+        "russian": "Я иду в школу.",
+        "turkish": "Okula gidiyorum.",
+        "note": "школа → школу (hareket)"
+      },
+      {
+        "russian": "Он любит музыку.",
+        "turkish": "O müziği seviyor.",
+        "note": "музыка → музыку (doğrudan nesne)"
+      },
+      {
+        "russian": "Я знаю тебя.",
+        "turkish": "Seni tanıyorum.",
+        "note": "ты → тебя (doğrudan nesne, canlı)"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "Yalın halden sonra en yaygın hal!",
+      "Canlı = yaşayan varlıklar, Cansız = nesneler",
+      "в/на + Accusative = gitmek; в/на + Prepositional = OLMAK"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  },
+  {
+    "case_number": 5,
+    "name_russian": "Творительный падеж",
+    "name_turkish": "-le/-la Hali (Instrumental)",
+    "questions_label": "Sorular",
+    "questions": "Кем? Чем? (Kimle? Neyle?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Aracı/araç/vasıta veya beraberliği gösterir. 'İLE' veya 'TARAFINDAN' anlamında. Türkçedeki -le/-la ekine benzer.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Instrumental bir şeyin NASIL yapıldığını veya KİMLE olduğunuzu gösterir. Şu durumlarda kullanılır:\n• С (ile - birlikte) edatından sonra\n• Meslek belirtirken (Он работает врачом - Doktor olarak çalışıyor)\n• Araç/vasıta gösterirken (kalemle yazmak)\n• Быть fiilinin geçmiş/gelecek zamanda (Он был студентом)",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril: -ом/-ем",
+      "Dişil: -ой/-ей",
+      "Nötr: -ом/-ем",
+      "Çoğul: -ами/-ями"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Я пишу ручкой.",
+        "turkish": "Kalemle yazıyorum.",
+        "note": "ручка → ручкой (araç)"
+      },
+      {
+        "russian": "Я иду с другом.",
+        "turkish": "Arkadaşımla gidiyorum.",
+        "note": "друг → другом (beraberlik)"
+      },
+      {
+        "russian": "Он работает врачом.",
+        "turkish": "Doktor olarak çalışıyor.",
+        "note": "врач → врачом (meslek)"
+      },
+      {
+        "russian": "Он был студентом.",
+        "turkish": "O öğrenciydi.",
+        "note": "студент → студентом (geçmiş zaman 'olmak')"
+      },
+      {
+        "russian": "Я горжусь тобой.",
+        "turkish": "Seninle gurur duyuyorum.",
+        "note": "ты → тобой (bazı fiillerden sonra)"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "Türkçedeki -le/-la eki gibi 'İLE' veya 'VASITASIYLA' düşün",
+      "С edatından sonra her zaman Instrumental",
+      "Работать'dan sonra meslekler Instrumental alır"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  },
+  {
+    "case_number": 6,
+    "name_russian": "Предложный падеж",
+    "name_turkish": "-de/-da Hali (Prepositional)",
+    "questions_label": "Sorular",
+    "questions": "О ком? О чём? (Kim hakkında? Ne hakkında?)",
+    "usage_label": "NE ZAMAN KULLANILIR",
+    "usage": "Her zaman edatlarla kullanılır! Konum veya konuşma konusunu gösterir. Asla tek başına kullanılmaz. Türkçedeki -de/-da ekine benzer.",
+    "explanation_label": "AÇIKLAMA",
+    "explanation": "Prepositional MUTLAKA bir edat gerektirir (isminden de anlaşılır!). Şu durumlarda kullanılır:\n• В/на edatlarından sonra (bir yerde BULUNURKEN, hareket değil)\n• О/об (hakkında) edatlarından sonra\n• Diğer edatlar: при (yanında/varlığında)",
+    "endings_label": "EKLER",
+    "endings": [
+      "Eril: -е/-и",
+      "Dişil: -е/-и",
+      "Nötr: -е/-и",
+      "Çoğul: -ах/-ях"
+    ],
+    "examples_label": "ÖRNEKLER",
+    "examples": [
+      {
+        "russian": "Я в школе.",
+        "turkish": "Ben okuldayım.",
+        "note": "школа → школе (konum, hareket değil)"
+      },
+      {
+        "russian": "Книга на столе.",
+        "turkish": "Kitap masanın üzerinde.",
+        "note": "стол → столе (konum)"
+      },
+      {
+        "russian": "Мы говорим о музыке.",
+        "turkish": "Müzik hakkında konuşuyoruz.",
+        "note": "музыка → музыке (о ile konu)"
+      },
+      {
+        "russian": "Я думаю о тебе.",
+        "turkish": "Sen hakkında düşünüyorum.",
+        "note": "ты → тебе (о edatından sonra)"
+      },
+      {
+        "russian": "Он живёт в России.",
+        "turkish": "Rusya'da yaşıyor.",
+        "note": "Россия → России (konum)"
+      }
+    ],
+    "tips_label": "İPUÇLARI",
+    "tips": [
+      "ASLA edatsız kullanılmaz!",
+      "в/на + Prepositional = -DE/-DA (konum)",
+      "в/на + Accusative = -E/-A (hareket)",
+      "En yaygın edat: в (içinde/da)"
+    ],
+    "practice_text": "🎯 Pratik yapmaya hazır mısın? /race komutunu kullan!"
+  }
+]
